@@ -1,1 +1,24 @@
 /* You can add global styles to this file, and also import other style files */
+
+html, body { height: 100%; }
+body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; }
+
+@media (max-width: 768px) {
+  .shop-container, .product-details-container, .cart-container, .orders-container, .profile-container {
+    padding: 10px;
+  }
+
+  .products-grid {
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  }
+
+  .cart-item, .order-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .quantity-add {
+    flex-direction: column;
+    gap: 5px;
+  }
+}

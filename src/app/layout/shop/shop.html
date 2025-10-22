@@ -1,0 +1,84 @@
+<div class="shop-container">
+  <h1 class="shop-title">🛍️ Shop Products</h1>
+
+  <!-- Filters -->
+  <div class="filters">
+    <mat-form-field appearance="outline" class="filter-field">
+      <mat-label>Category</mat-label>
+      <mat-select [(ngModel)]="filters.category">
+        <mat-option value="">All</mat-option>
+        <mat-option *ngFor="let cat of categories" [value]="cat._id">
+          {{ cat.name }}
+        </mat-option>
+      </mat-select>
+    </mat-form-field>
+
+    <mat-form-field appearance="outline" class="filter-field">
+      <mat-label>Search</mat-label>
+      <input
+        matInput
+        [(ngModel)]="filters.search"
+        placeholder="Search products..."
+      />
+    </mat-form-field>
+
+    <mat-form-field appearance="outline" class="filter-field small-field">
+      <mat-label>Min Price</mat-label>
+      <input matInput type="number" [(ngModel)]="filters.minPrice" />
+    </mat-form-field>
+
+    <mat-form-field appearance="outline" class="filter-field small-field">
+      <mat-label>Max Price</mat-label>
+      <input matInput type="number" [(ngModel)]="filters.maxPrice" />
+    </mat-form-field>
+
+    <div class="filter-buttons">
+      <button mat-flat-button color="primary" (click)="applyFilters()">Apply</button>
+      <button mat-stroked-button color="warn" (click)="resetFilters()">Reset</button>
+    </div>
+  </div>
+
+  <!-- Loading & Error -->
+  <div class="center" *ngIf="loading">
+    <mat-progress-spinner mode="indeterminate"></mat-progress-spinner>
+  </div>
+  <p *ngIf="error" class="error">{{ error }}</p>
+
+  <!-- Products -->
+  <div class="products-grid">
+    <mat-card
+      *ngFor="let product of products"
+      class="product-card"
+      [routerLink]="['/products', product.slug]"
+    >
+      <div class="product-image">
+        <img
+          [src]="'http://localhost:3000' + product.images![product.currentImageIndex]"
+          alt="{{ product.name }}"
+        />
+        <button
+          class="nav-btn prev"
+          (click)="prevImage(product); $event.stopPropagation()"
+        >
+          ‹
+        </button>
+        <button
+          class="nav-btn next"
+          (click)="nextImage(product); $event.stopPropagation()"
+        >
+          ›
+        </button>
+      </div>
+
+      <mat-card-content class="product-info">
+        <h3>{{ product.name }}</h3>
+        <p class="brand">{{ product.brand }}</p>
+        <p class="price">${{ product.finalPrice }}</p>
+      </mat-card-content>
+
+      <mat-card-actions class="product-actions">
+        <button mat-raised-button color="primary">Add to Cart</button>
+      </mat-card-actions>
+    </mat-card>
+  </div>
+</div>

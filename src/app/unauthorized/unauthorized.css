@@ -1,0 +1,37 @@
+body, html {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+}
+
+.min-h-screen {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+h1 {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+  color: #0074cd;
+  text-align: center;
+  font-weight: bold;
+}
+
+p {
+  color: #555;
+}
+
+a {
+  display: inline-block;
+  padding: 10px 24px;
+  border-radius: 10px;
+  text-decoration: none;
+  transition: 0.3s;
+  color: #001855;
+}
+
+a:hover {
+  opacity: 0.9;
+}

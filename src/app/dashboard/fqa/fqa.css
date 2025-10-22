@@ -1,0 +1,62 @@
+.fqa-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.title {
+  text-align: center;
+  font-weight: bold;
+  margin-bottom: 25px;
+  color: #2c3e50;
+}
+
+.faq-form-card {
+  margin-bottom: 25px;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.w-100 {
+  width: 100%;
+}
+
+.form-actions {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+}
+
+.loading-spinner {
+  display: flex;
+  justify-content: center;
+  margin: 40px 0;
+}
+
+.faq-table-container {
+  margin-top: 20px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.active {
+  color: green;
+  font-weight: 600;
+}
+
+.inactive {
+  color: red;
+  font-weight: 600;
+}
+
+.empty-state {
+  text-align: center;
+  color: #777;
+  margin-top: 40px;
+}
+
+.empty-state mat-icon {
+  font-size: 40px;
+  display: block;
+  margin: 0 auto 10px;
+}

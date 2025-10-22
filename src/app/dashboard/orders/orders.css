@@ -1,0 +1,97 @@
+.orders-container {
+  padding: 1.5rem;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.orders-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+
+.orders-table th, .orders-table td {
+  padding: 0.8rem;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.status-badge {
+  padding: 4px 8px;
+  border-radius: 6px;
+  color: #fff;
+  text-transform: capitalize;
+  font-size: 0.9rem;
+}
+.status-badge.pending { background-color: #f0ad4e; }
+.status-badge.prepared { background-color: #0275d8; }
+.status-badge.shipped { background-color: #5bc0de; }
+.status-badge.received { background-color: #5cb85c; }
+.status-badge.rejected,
+.status-badge.canceled_by_admin,
+.status-badge.canceled_by_user { background-color: #d9534f; }
+
+.actions select {
+  margin: 0 0.5rem;
+  padding: 0.3rem;
+}
+.cancel-btn, .view-btn {
+  background: #0275d8;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+.cancel-btn {
+  background: #d9534f;
+}
+.cancel-btn:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+/* Modal styles */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  z-index: 10;
+}
+.modal {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: white;
+  z-index: 11;
+  width: 600px;
+  max-height: 80vh;
+  overflow-y: auto;
+  border-radius: 10px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+  padding: 1.5rem;
+}
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.close-btn {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+.items-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 0.5rem;
+}
+.items-table th, .items-table td {
+  border: 1px solid #ccc;
+  padding: 6px;
+  text-align: left;
+}

@@ -1,0 +1,169 @@
+/* 🔹 Container and Layout */
+.container {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #f9fafc;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* 🔹 Title */
+.container h2 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #2d2d2d;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+/* 🔹 Table */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.table th,
+.table td {
+  padding: 14px 16px;
+  text-align: center;
+  font-size: 15px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.table th {
+  background-color: #2d3748;
+  color: #fff;
+  font-weight: 600;
+}
+
+.table tbody tr:hover {
+  background-color: #f3f6fa;
+  transition: 0.25s;
+}
+
+/* 🔹 Buttons */
+button[mat-raised-button] {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-weight: 500;
+  cursor: pointer;
+  color: #fff;
+  transition: 0.2s ease;
+}
+
+button[color='primary'] {
+  background-color: #007bff;
+}
+button[color='primary']:hover:not(:disabled) {
+  background-color: #0066d6;
+}
+
+button[color='accent'] {
+  background-color: #ffb300;
+}
+button[color='accent']:hover:not(:disabled) {
+  background-color: #e6a200;
+}
+
+button[color='warn'] {
+  background-color: #e63946;
+}
+button[color='warn']:hover:not(:disabled) {
+  background-color: #c92c3b;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* 🔹 Text Colors */
+.text-success {
+  color: #28a745;
+}
+
+.text-danger {
+  color: #dc3545;
+}
+
+.text-muted {
+  color: #6c757d;
+}
+
+/* 🔹 Spinner */
+.mat-mdc-progress-spinner {
+  margin: 40px auto;
+}
+
+/* 🔹 Responsive Table → Cards */
+@media (max-width: 900px) {
+  .table {
+    display: none;
+  }
+
+  .testimonial-card {
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.07);
+    padding: 18px;
+    margin-bottom: 16px;
+  }
+
+  .testimonial-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .testimonial-header h5 {
+    font-size: 1rem;
+    margin: 0;
+    color: #333;
+  }
+
+  .testimonial-meta {
+    font-size: 13px;
+    color: #6c757d;
+  }
+
+  .testimonial-message {
+    margin: 10px 0;
+    font-size: 14px;
+    color: #444;
+  }
+
+  .testimonial-status {
+    margin: 8px 0;
+    font-size: 14px;
+  }
+
+  .testimonial-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 10px;
+  }
+}
+
+/* 🔹 Empty State */
+.text-center {
+  text-align: center;
+}
+
+.mt-4 {
+  margin-top: 1.5rem;
+}
+
+.text-muted {
+  font-size: 15px;
+}

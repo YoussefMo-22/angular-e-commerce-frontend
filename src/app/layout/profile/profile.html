@@ -1,0 +1,15 @@
+<div class="profile-container">
+  <h1>My Profile</h1>
+  <form>
+    <label>Name</label>
+    <input type="text" [(ngModel)]="user.name" name="name" />
+
+    <label>Email</label>
+    <input type="email" [(ngModel)]="user.email" name="email" />
+
+    <label>Phone</label>
+    <input type="text" [(ngModel)]="user.phone" name="phone" />
+
+    <button mat-raised-button color="primary" (click)="saveProfile()">Save Changes</button>
+  </form>
+</div>

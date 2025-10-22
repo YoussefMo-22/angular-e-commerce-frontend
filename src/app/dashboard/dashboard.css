@@ -1,0 +1,129 @@
+.dashboard-container {
+  display: flex;
+  height: 100vh;
+  background: #f4f6f9;
+  font-family: 'Poppins', sans-serif;
+  transition: all 0.3s ease;
+}
+
+/* Sidebar Styles */
+.sidebar {
+  width: 250px;
+  background: #1f1f2e;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  transition: width 0.3s ease;
+  padding: 20px 0;
+  overflow: hidden;
+  z-index: 2000;
+}
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.4);
+  z-index: 1500; /* below sidebar but above content */
+}
+.sidebar.closed {
+  width: 80px;
+}
+
+.sidebar .logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  color: #fff;
+}
+
+.sidebar nav {
+  display: flex;
+  flex-direction: column;
+  margin-top: 1rem;
+}
+
+.sidebar nav a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #b0b0c3;
+  padding: 12px 20px;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  margin: 3px 10px;
+  font-size: 0.95rem;
+}
+
+.sidebar nav a:hover,
+.sidebar nav a.active {
+  background: #007bff;
+  color: #fff;
+}
+
+.sidebar nav a mat-icon {
+  font-size: 22px;
+}
+
+/* Logout link */
+.sidebar nav a.logout {
+  margin-top: auto;
+  color: #ff5e57;
+}
+
+.sidebar nav a.logout:hover {
+  background: #ff5e57;
+  color: white;
+}
+
+/* Topbar for mobile */
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #1f1f2e;
+  color: #fff;
+  padding: 10px 20px;
+}
+
+.topbar button {
+  color: white;
+}
+
+.content {
+  flex: 1;
+  padding: 2rem;
+  overflow-y: auto;
+  transition: margin-left 0.3s ease;
+}
+
+/* Mobile view adjustments */
+@media (max-width: 900px) {
+  .dashboard-container.mobile {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    position: fixed;
+    height: 100%;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    transform: translateX(-100%);
+    transition: transform 0.3s ease;
+  }
+
+  .sidebar:not(.closed) {
+    transform: translateX(0);
+  }
+
+  .content {
+    padding: 1rem;
+  }
+}
